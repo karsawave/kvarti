@@ -1,0 +1,60 @@
+{
+  "title": "Meta Keywords Masih Perlu Diisi? Untuk Google, Tidak",
+  "slug": "meta-keywords-masih-perlu",
+  "language": "id",
+  "status": "draft",
+  "excerpt": "Kolom Meta Keywords masih ada di banyak CMS, tetapi Google tidak memakainya. Ini dua kolom yang lebih layak mendapat waktumu.",
+  "categories": ["SEO"],
+  "tags": ["meta tag", "judul artikel", "meta description"],
+  "noindex": false,
+  "meta_title": "Meta Keywords: Masih Perlu Diisi untuk SEO?",
+  "meta_description": "Google Search tidak memakai meta keywords. Lihat alasannya, kapan kolom itu tetap diisi, dan cara memakai waktunya untuk judul dan deskripsi.",
+  "og_title": "Berhenti mengisi kolom Meta Keywords",
+  "og_description": "Google tidak memakainya. Pakai waktunya untuk judul dan deskripsi yang membuat orang mengeklik.",
+  "twitter_card": "summary_large_image",
+  "featured_image": {
+    "width": 1200,
+    "height": 630,
+    "alt": "Formulir CMS dengan kolom Meta Keywords kosong dan kolom judul terisi",
+    "idea": "Screenshot of a CMS form: the keywords field is empty, the title field is highlighted"
+  },
+  "type": "explainer",
+  "main_keyword": "meta keywords",
+  "search_intent": "informational",
+  "summary": "Google Search tidak memakai tag meta keywords, jadi kolom itu boleh kosong. Judul dan meta description lebih berguna karena bisa tampil di hasil pencarian.",
+  "key_facts": [
+    "Google Search tidak memakai tag meta keywords.",
+    "Google tidak menetapkan batas panjang untuk elemen title maupun meta description."
+  ],
+  "faqs": [
+    {
+      "question": "Apakah meta keywords lama perlu dihapus?",
+      "answer": "Tidak perlu dikejar. Google mengabaikannya, jadi menghapusnya tidak akan mengubah peringkat."
+    },
+    {
+      "question": "Apakah tags artikel sama dengan meta keywords?",
+      "answer": "Berbeda. Tags mengelompokkan artikel dan biasanya terlihat pembaca sebagai tautan."
+    }
+  ],
+  "entities": ["Google Search", "meta keywords", "meta description"],
+  "facts": [
+    {
+      "claim": "Google Search does not use the keywords meta tag",
+      "source": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "time_sensitive": true,
+      "checked": "2026-12-31"
+    },
+    {
+      "claim": "No length limit for the title element; title links are truncated to fit the device",
+      "source": "https://developers.google.com/search/docs/appearance/title-link",
+      "time_sensitive": true,
+      "checked": "2026-12-31"
+    },
+    {
+      "claim": "No length limit for the meta description; snippets are truncated",
+      "source": "https://developers.google.com/search/docs/appearance/snippet",
+      "time_sensitive": true,
+      "checked": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "site": {
+    "name": "Example Blog",
+    "url": "https://example.com",
+    "article_path": "/blog/{slug}",
+    "language": "en",
+    "author": "Author Name",
+    "audience": "Small business owners who manage their own website",
+    "goal": "leads"
+  },
+  "voice": {
+    "summary": "Friendly and direct. Speaks to one reader as you.",
+    "samples": ["https://example.com/blog/an-article-you-like"],
+    "avoid": ["game changer"]
+  }
+}

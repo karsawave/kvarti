@@ -1,0 +1,11 @@
+{
+  "name": "kvarti",
+  "owner": { "name": "karsawave" },
+  "plugins": [
+    {
+      "name": "kvarti",
+      "source": "./",
+      "description": "Plans, writes, refreshes, and checks articles for any blog or website, with the metadata for search and AI answers (SEO and GEO). Honest by design: no invented facts."
+    }
+  ]
+}

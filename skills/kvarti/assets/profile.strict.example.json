@@ -1,0 +1,86 @@
+{
+  "site": {
+    "name": "Blog Contoh",
+    "url": "https://example.com",
+    "article_path": "/blog/{slug}",
+    "language": "id",
+    "author": "Nama Penulis",
+    "audience": "Pembaca Indonesia yang tertarik teknologi",
+    "goal": "ads"
+  },
+  "voice": {
+    "summary": "Semi-formal, langsung ke masalah, selalu punya sikap.",
+    "exact_case": ["Saya", "Kamu"],
+    "avoid": [
+      "Anda",
+      "\u2014",
+      "di era digital",
+      "selain itu",
+      "tidak hanya itu",
+      "dengan demikian",
+      "penting untuk dicatat",
+      "semoga bermanfaat"
+    ]
+  },
+  "rules": [
+    "Tanpa emoji dan kalimat dalam kurung.",
+    "Penutup berisi sikap atau ajakan, bukan rangkuman.",
+    "Bold maksimal 2 per section.",
+    "Kalimat pertama tiap H2 langsung menjawab heading, maksimal 50 kata."
+  ],
+  "limits": {
+    "title": [1, 60],
+    "excerpt": [1, 200],
+    "categories": [1, 2],
+    "tags": [1, 6],
+    "meta_title": [50, 60],
+    "meta_description": [150, 160],
+    "meta_keywords": [1, 5],
+    "og_title": [1, 70],
+    "og_description": [1, 200],
+    "slug_words": [1, 6],
+    "image_alt": [1, 125],
+    "words": [800, null],
+    "paragraph_sentences": [null, 4],
+    "internal_links": [2, null],
+    "key_facts": [4, 4],
+    "faqs": [3, 3]
+  },
+  "checkpoints": ["market", "outline"],
+  "output": {
+    "folder": "articles",
+    "cms_fields": {
+      "Main Content": {
+        "Title": "title",
+        "Content": "article.md",
+        "Excerpt": "excerpt",
+        "Categories": "categories",
+        "Tags": "tags"
+      },
+      "Media & SEO": {
+        "Alt Text": "featured_image.alt",
+        "Meta Title": "meta_title",
+        "Meta Description": "meta_description",
+        "Meta Keywords": "meta_keywords",
+        "OG Title": "og_title",
+        "OG Description": "og_description",
+        "Twitter Card": "twitter_card"
+      },
+      "GEO & Structure": {
+        "Structured Summary": "summary",
+        "Key Facts": "key_facts",
+        "FAQs": "faqs",
+        "Entities": "entities",
+        "Search Intent": "search_intent"
+      },
+      "Advanced": {
+        "Status": "=Draft",
+        "Author": "author",
+        "Slug": "slug",
+        "Language": "language",
+        "Canonical": "canonical",
+        "Noindex": "noindex"
+      }
+    }
+  }
+}

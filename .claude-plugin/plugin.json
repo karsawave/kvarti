@@ -1,0 +1,10 @@
+{
+  "name": "kvarti",
+  "version": "0.1.0",
+  "description": "Plans, writes, refreshes, and checks articles for any blog or website, with the metadata for search and AI answers (SEO and GEO). Honest by design: no invented facts.",
+  "author": { "name": "karsawave" },
+  "license": "MIT",
+  "homepage": "https://github.com/karsawave/kvarti",
+  "repository": "github:karsawave/kvarti",
+  "keywords": ["article", "blog", "copywriting", "seo", "geo", "metadata"]
+}

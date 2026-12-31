@@ -1,0 +1,31 @@
+name: Wrong or weak result
+description: kvarti failed, the checker is wrong, or the article is not good enough
+labels: ["bug"]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command or request
+      placeholder: /kvarti how to choose hosting for a small shop
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: kvarti version
+      description: "`version` in SKILL.md"
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What you got, and what you expected
+      description: Paste the sentence, field, or checker line. Remove private material.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Agent and system
+      placeholder: Claude Code, Windows 11, Python 3.12
